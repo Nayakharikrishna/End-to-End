@@ -32,7 +32,7 @@ pipeline {
         ]) {
             sh '''
                 mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.0.0.4389:sonar \
-                -Dsonar.host.url=http://54.242.127.93:9000 \
+                -Dsonar.host.url=http://<IPv4>:9000 \
                 -Dsonar.token="$SONAR_TOKEN"
             '''
         }
